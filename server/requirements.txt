@@ -7,16 +7,16 @@ python-multipart  # for file uploads
 langchain
 langchain-community
 langchain-core
-langchain-groq
+langchain-openai  # Added for OpenAI LLM support
 
 # Vectorstore
-# chromadb
-pinecone
+pinecone-client  # Updated package name for Pinecone
 
 # Embeddings
 # sentence-transformers
 # langchain-google-generative-ai
 langchain-google-genai
+openai  # Added for OpenAI embeddings and chat models
 
 # PDF Parsing
 PyPDF  # backend for PyPDFLoader via langchain_community
@@ -31,7 +31,3 @@ tqdm
 
 # Logging (optional but recommended)
 loguru
-
-
-
-#  uv pip install -r requirements.txt
