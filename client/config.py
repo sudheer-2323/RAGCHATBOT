@@ -1,2 +1,2 @@
-API_URL="http://127.0.0.1:8000"
-# API_URL="https://"
+# API_URL="http://127.0.0.1:8000"
+API_URL="https://ragchatbot-28wi.onrender.com"
