@@ -10,7 +10,7 @@ langchain-core
 langchain-openai  # Added for OpenAI LLM support
 
 # Vectorstore
-pinecone-client  # Updated package name for Pinecone
+pinecone  # Updated package name for Pinecone
 
 # Embeddings
 # sentence-transformers
